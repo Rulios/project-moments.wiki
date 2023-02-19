@@ -1,7 +1,8 @@
 # Welcome to the project-moments wiki!
 
 
-## Name: currently I have no name for this project yet, so until I figure out, it’ll be called project-moments
+## Name
+Currently I have no name for this project yet, so until I figure out, it’ll be called project-moments
 
 ## Desire and Objectives
 
