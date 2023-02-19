@@ -6,6 +6,7 @@ The fields that describes a Project are:
 
 * Name 
 * Moments[1 to many]
+* Notification period (How often to remind the user to append a Moment to this project)
 * Date of creation
 
 
