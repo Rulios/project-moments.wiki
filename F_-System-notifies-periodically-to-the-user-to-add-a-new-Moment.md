@@ -32,9 +32,11 @@ The notification are meant to be saved.
 In both cases, the system should store the notification. 
 
 **If the user clicks the notification**
+
 The system should redirect the user to the intended view based on the text of the notification 
 
 **If the user ignores the notification**
+
 The system should store the notification, so the user can do what the notification is asking at a later date. 
 
 
