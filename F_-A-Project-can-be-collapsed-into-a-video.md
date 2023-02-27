@@ -13,7 +13,7 @@ The video will contain all the Moment of the selected Project.
 A Moment duration in the video can be split by: 
 - Original Moment duration
 - General minimum and maximum inputted by the user
-- Weighted moment (secondary feature [see here](https://github.com/Rulios/project-moments/wiki#secondary-features-not-very-important-at-least-not-now)
+- Weighted moment (secondary feature [see here](https://github.com/Rulios/project-moments/wiki#secondary-features-not-very-important-at-least-not-now))
 
 ## System behaviour
 
