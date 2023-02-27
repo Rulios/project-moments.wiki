@@ -20,7 +20,7 @@ Notification options:
 
 ### Before 
 
-..
+The system must compute the notification depending on what the user chose at the notification settings of the Project. 
 
 ### During 
 
