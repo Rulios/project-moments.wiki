@@ -42,12 +42,12 @@ I think that this weight can be calculated by:
 
 ## BASES
 -	Color: thinking black and orange.
--- Primary: 
--- Secondary: 
--- Background: #252432
--- Surface: #E0B63C, 8075ff
+- Primary: 
+- Secondary: 
+- Background: #252432
+- Surface: #E0B63C, 8075ff
 
--	Text font
+-	Text font: Space Grotesk
 -	Style (modern, formal, etc,.): 
 
 
