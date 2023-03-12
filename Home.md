@@ -41,7 +41,12 @@ I think that this weight can be calculated by:
 -	Flutter 
 
 ## BASES
--	Color: 
+-	Color: thinking black and orange.
+-- Primary: 
+-- Secondary: 
+-- Background: #252432
+-- Surface: #E0B63C, 8075ff
+
 -	Text font
 -	Style (modern, formal, etc,.): 
 
