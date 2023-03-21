@@ -41,6 +41,12 @@ I think that this weight can be calculated by:
 -	Flutter 
 
 ## BASES
+
+To be honest, I'll try to reuse what Flutter has to offer me with design patterns and colors. If there's a possibility (in time terms) to polish the design as wanted, then these'll be the aspects to take into account. 
+
+
+For color, use the 60-30-10 rule.
+
 -	Color: thinking black and orange.
 - Primary: 
 - Secondary: 
