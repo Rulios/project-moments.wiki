@@ -1,6 +1,10 @@
 ## Description
 
+This is the view where the user first sees when opens the app. 
 
+In here, the user may see all his projects, as well as recent activities (created a new Project, linked a Moment to a Project, etc)
+
+Also, from this view, there shuld be an actionable element that the user can use as a shortcut to upload a Moment.
 
 
 ## Features that contains
