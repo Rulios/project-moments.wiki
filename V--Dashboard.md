@@ -9,6 +9,10 @@ Also, from this view, there shuld be an actionable element that the user can use
 
 ## Features that contains
 
+* User can view its Project and Moments. 
+* User can go to the following views by an action: 
+  * CRU of General configuration 
+  * Upload or creation of a Moment
 
 
 ## Layout
