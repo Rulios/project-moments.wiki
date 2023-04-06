@@ -16,5 +16,8 @@ Also, from this view, there shuld be an actionable element that the user can use
 
 
 ## Layout
+![Dashboard](https://user-images.githubusercontent.com/22872640/230506285-a8750a9e-8b0b-4174-9ddd-9c7a3c3b074d.png)
+
+
 
 
