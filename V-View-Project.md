@@ -12,7 +12,8 @@ The user must see all Moments from that Project. Also, the user must be able to 
 * User can view and expand all its Moments
 * User can create a video based on the Moments of the Project
 * User can go to the Project's Configuration View
-
+* User can add a Moment from this view. 
+* User can link a Moment from this view (not prioritary)
 
 ## Layout
 
